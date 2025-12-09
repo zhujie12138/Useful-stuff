@@ -1,0 +1,5 @@
+Sunset=['#023047ff','#126782ff','#219ebcff','#43b4baff','#fda10dff','#fb8500ff','#db6202ff','#bb3e03ff','#ae2012ff','#941b10ff']
+chinese_green_blue=["#00416A", "#2A7F62", "#A68C6C", "#E63946"]
+Roadtrip=['#8b3836','#cb4a49','#d74f2d','#c3a784','#cc8a2c','#e58a2c','#4b4f25','#28678b','#173f55']
+
+cmap = mcolors.LinearSegmentedColormap.from_list("",green_blue)
